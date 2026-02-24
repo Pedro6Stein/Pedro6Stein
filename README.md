@@ -2,11 +2,15 @@
   
 # <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px"> Olá, eu sou o Pedro Stein!
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=5400&pause=1000&color=F7E871&center=true&width=435&lines=Transformando+desafio+em+solu%C3%A7%C3%A3o)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=4000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=500&lines=Engenheiro+de+Software+Full+Stack;Transformando+desafios+em+arquitetura;React,+Java,+Python,+Node+%26+Delphi)](https://git.io/typing-svg)
 
-[![LinkedIn](https://img.shields.io/badge/-CONECTE--SE-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-stein-2b5433213)
-[![Email](https://img.shields.io/badge/-EMAIL-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zodtewill@gmail.com)
-[![Portfolio](https://img.shields.io/badge/-PORTFÓLIO-6e5494?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pedro6Stein)
+<p align="center">
+  <a href="https://www.linkedin.com/in/pedro-stein-2b5433213"><img src="https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:zodtewill@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/Pedro6Stein"><img src="https://img.shields.io/badge/-Portfólio-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio"></a>
+</p>
+
+**Construindo ecossistemas escaláveis de ponta a ponta. Foco em arquitetura, código limpo e impacto no negócio.**
 
 </div>
 
@@ -16,114 +20,77 @@
 
 <div align="center">
 
-### 🔮 Linguagens
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-007396?style=for-the-badge&logo=openjdk&logoColor=white)
+### 🔮 Back-end & Arquitetura
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/Delphi-EE2222?style=for-the-badge&logo=embarcadero&logoColor=white" alt="Delphi">
 
-### 🎨 Frontend
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Angular](https://img.shields.io/badge/-Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![Three.js](https://img.shields.io/badge/-Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+### 🎨 Front-end & Mobile
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" alt="Next">
+<img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="RN">
+<img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TS">
+<img src="https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=three.js&logoColor=white" alt="Three">
+<img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind">
 
-### 📱 Mobile
-![React Native](https://img.shields.io/badge/-React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Expo](https://img.shields.io/badge/-Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/-Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-
-### 🗄️ Bancos de Dados
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+### 🗄️ Dados & Infraestrutura
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="Postgres">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
+<img src="https://img.shields.io/badge/Git_Flow-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
 
 </div>
 
 ---
 
-## 🚀 Meus Projetos Destacados
+## 🚀 Engenharia e Projetos de Destaque
 
 <div align="center">
 
-### 🎮 [Portfólio 3D Interativo](https://github.com/Pedro6Stein/Portifolio_3D)
-[![Portfolio 3D Preview](https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=Portifolio_3D&theme=radical&show_owner=true)](https://github.com/Pedro6Stein/Portifolio_3D)
-<div style="margin: 10px 0;">
-  <img src="https://img.shields.io/badge/React-19-61DAFB?logo=react" alt="React">
-  <img src="https://img.shields.io/badge/Three.js-0.173.0-000000?logo=three.js" alt="Three.js">
-  <img src="https://img.shields.io/badge/GSAP-3.12.7-88ce02?logo=greensock" alt="GSAP">
-</div>
-<p>Portfólio imersivo com experiências 3D interativas e animações fluidas</p>
+### ⚖️ LexControl Ecosystem - SaaS Jurídico
+<p><b>Engenharia de Software de Alta Performance para Gestão Jurídica</b></p>
+<p>Ecossistema completo para escritórios de advocacia que buscam automação financeira e controle processual. Desenvolvido com arquitetura modular, seguindo rigorosamente os princípios de Clean Code e SOLID. Focado em escalabilidade e organização de domínio.</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-25-ED8B00?logo=openjdk" alt="Java">
+  <img src="https://img.shields.io/badge/Spring_Boot-3.0-6DB33F?logo=spring" alt="Spring">
+  <img src="https://img.shields.io/badge/Next.js-14-000000?logo=next.js" alt="Next.js">
+  <img src="https://img.shields.io/badge/Tailwind-3.0-06B6D4?logo=tailwindcss" alt="Tailwind">
+</p>
+<a href="https://github.com/Nezo25/lexcontrol-api">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Nezo25&repo=lexcontrol-api&theme=tokyonight&show_owner=true" alt="LexControl Repo">
+</a>
 
----
+<br><br>
 
-### 📱 [FatecHorarioApp](https://github.com/Pedro6Stein/FatecHorarioApp)
-[![FatecHorarioApp Preview](https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=FatecHorarioApp&theme=radical&show_owner=true)](https://github.com/Pedro6Stein/FatecHorarioApp)
-<div style="margin: 10px 0;">
-  <img src="https://img.shields.io/badge/React_Native-0.79.2-61DAFB?logo=react" alt="React Native">
-  <img src="https://img.shields.io/badge/TypeScript-5.8.3-3178C6?logo=typescript" alt="TypeScript">
-  <img src="https://img.shields.io/badge/Expo-53.0.9-4CAF50?logo=expo" alt="Expo">
-</div>
-<p>Aplicativo para gerenciamento de horários acadêmicos com interface intuitiva</p>
+### 📱 Fatec Horários App
+<p>Aplicativo mobile desenvolvido em <b>React Native (Expo)</b> para substituir a leitura de PDFs complexos por uma interface nativa fluida, com navegação assíncrona e renderização offline.</p>
+<a href="https://github.com/Pedro6Stein/FatecHorarioApp">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=FatecHorarioApp&theme=tokyonight" alt="Fatec Horarios">
+</a>
 
----
+<br><br>
 
-### 🛒 [E-Commerce Full Stack](https://github.com/Pedro6Stein/Full-Stack-E-commerce)
-[![E-Commerce Preview](https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=Full-Stack-E-commerce&theme=radical&show_owner=true)](https://github.com/Pedro6Stein/Full-Stack-E-commerce)
-<div style="margin: 10px 0;">
-  <img src="https://img.shields.io/badge/Angular-16-DD0031?logo=angular" alt="Angular">
-  <img src="https://img.shields.io/badge/Spring_Boot-3.1.5-6DB33F?logo=spring" alt="Spring Boot">
-  <img src="https://img.shields.io/badge/PostgreSQL-15-4169E1?logo=postgresql" alt="PostgreSQL">
-</div>
-<p>Plataforma completa de e-commerce com arquitetura microservices</p>
-
----
-
-### 🛡️ [StopBully](https://github.com/Pedro6Stein/StopBully)
-[![StopBully Preview](https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=StopBully&theme=radical&show_owner=true)](https://github.com/Pedro6Stein/StopBully)
-<div style="margin: 10px 0;">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-1572B6?logo=css3" alt="CSS3">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript" alt="JavaScript">
-</div>
-<p>Plataforma de conscientização contra bullying com recursos interativos</p>
-
----
-
-### 🔌 [Circuitos com React](https://github.com/Pedro6Stein/CircuitosComReact)
-[![Circuitos Preview](https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=CircuitosComReact&theme=radical&show_owner=true)](https://github.com/Pedro6Stein/CircuitosComReact)
-<div style="margin: 10px 0;">
-  <img src="https://img.shields.io/badge/React-18-61DAFB?logo=react" alt="React">
-  <img src="https://img.shields.io/badge/Vite-FFCB2B?logo=vite" alt="Vite">
-  <img src="https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript" alt="JavaScript">
-</div>
-<p>Simulador interativo de circuitos elétricos desenvolvido em React</p>
+### 🎮 Portfólio 3D Interativo
+<p>Aplicação web imersiva explorando a intersecção entre design e engenharia. Manipulação avançada de *meshes* e modelos glTF em tempo real utilizando <b>React e Three.js</b>.</p>
+<a href="https://github.com/Pedro6Stein/Portifolio_3D">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Pedro6Stein&repo=Portifolio_3D&theme=tokyonight" alt="Portfolio 3D">
+</a>
 
 </div>
 
 ---
 
-## 📊 Minhas Estatísticas no GitHub
+## 📊 Analytics & Contribuições
 
 <div align="center">
 
-![Estatísticas GitHub](https://github-readme-stats.vercel.app/api?username=Pedro6Stein&show_icons=true&theme=radical&bg_color=0d1117&hide_border=true&include_all_commits=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Pedro6Stein&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="Estatísticas GitHub" width="48%">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro6Stein&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens" width="48%">
 
-![Linguagens Mais Usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=Pedro6Stein&layout=compact&theme=radical&bg_color=0d1117&hide_border=true)
+<br><br>
 
-![Sequência de Contribuições](https://github-readme-streak-stats.herokuapp.com/?user=Pedro6Stein&theme=radical&background=0d1117&hide_border=true)
-
-</div>
-
----
-
-## 🏆 Minhas Conquistas
-
-<div align="center">
-
-![Troféus GitHub](https://github-profile-trophy.vercel.app/?username=Pedro6Stein&theme=radical&margin-w=15&no-frame=true&row=2&column=4)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Pedro6Stein&theme=tokyonight&hide_border=true" alt="Sequência de Contribuições">
 
 </div>
 
@@ -131,15 +98,14 @@
 
 <div align="center">
 
-## 🤝 Vamos Trabalhar Juntos!
+## 🤝 Vamos construir a próxima solução juntos?
 
-Estou sempre aberto a colaborações e novas oportunidades. Vamos criar algo incrível!
+Sou movido a desafios complexos. Se você busca alguém que una visão técnica profunda a uma mentalidade de produto, me mande uma mensagem!
 
-📧 **Email:** [zodtewill@gmail.com](mailto:zodtewill@gmail.com)  
-🔗 **LinkedIn:** [Pedro Stein](https://www.linkedin.com/in/pedro-stein-2b5433213)
+<a href="mailto:zodtewill@gmail.com"><img src="https://img.shields.io/badge/Me_mande_um_email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.linkedin.com/in/pedro-stein-2b5433213"><img src="https://img.shields.io/badge/Conecte--se_no_LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
-![Contador de Visitas](https://komarev.com/ghpvc/?username=Pedro6Stein&color=blueviolet&style=flat-square)
-
-⭐️ Por [Pedro Stein](https://github.com/Pedro6Stein)
+<br><br>
+<img src="https://komarev.com/ghpvc/?username=Pedro6Stein&color=7AA2F7&style=flat-square&label=VISITAS+AO+PERFIL" alt="Contador de Visitas">
 
 </div>
