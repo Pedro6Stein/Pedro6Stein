@@ -1,11 +1,15 @@
 <div align="center">
 
-# Pedro Stein
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <img src="./assets/banner-light.svg" alt="Pedro Stein, Engenheiro de Software Full Stack" width="100%">
+</picture>
 
-**Engenheiro de Software Full Stack** · Bragança Paulista, SP
+<br><br>
 
 Construo sistemas de ponta a ponta, da modelagem do banco à interface,<br>
-com foco em arquitetura limpa, dados confiáveis e impacto real no negócio.
+com foco em arquitetura limpa, dados confiáveis e impacto real no negócio.<br>
+<sub>Bragança Paulista, SP</sub>
 
 <br>
 
@@ -39,6 +43,25 @@ const pedro = {
 
 **Na VCAT Boats**, levei interfaces 3D imersivas para a web com React e Three.js, otimizando renderização e modelos no Blender.
 
+<details>
+<summary><b>Ver minha trajetória completa</b></summary>
+<br>
+
+```mermaid
+timeline
+    2020 : Técnico em Desenvolvimento de Sistemas no IFSP
+    2023 : StopBully apresentado na Bragantec
+         : Monitor de Física no IFSP
+    2024 : Início de Gestão da TI na FATEC
+         : Lábramo Centronics
+    2025 : Front-end 3D na VCAT Boats
+         : Full Stack na Humanitarian Calçados
+         : Pesquisa quântica no Fatec Summit
+    2026 : GovTrace, MiauShop e LEVE Ops
+```
+
+</details>
+
 ## Projetos em destaque
 
 <table>
@@ -53,6 +76,16 @@ Plataforma de transparência pública que transforma os gastos dos 645 municípi
 `React` `Node.js` `Express` `Material UI` `Estatística`
 
 [Site](https://gov-trace.vercel.app) · [Front-end](https://github.com/Pedro6Stein/GovTrace) · [API](https://github.com/Pedro6Stein/Govtrace-Api)
+
+<details>
+<summary>Bastidores técnicos</summary>
+
+- Toda a estatística roda na API, não no navegador
+- Cada despesa contada uma única vez, mesmo passando por empenho, liquidação e pagamento
+- Gastos classificados pela atividade oficial das empresas (CNAE), via BrasilAPI
+- 40 testes automatizados, CORS restrito e erros com código de rastreio
+
+</details>
 
 </td>
 <td width="50%" valign="top">
@@ -140,6 +173,13 @@ Experiência web imersiva com cenas 3D interativas, modelos glTF animados e tran
 <br>
 
 <div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Pedro6Stein/Pedro6Stein/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/Pedro6Stein/Pedro6Stein/output/github-snake.svg" alt="Animação das minhas contribuições no GitHub" width="100%">
+</picture>
+
+<br><br>
 
 **Vamos conversar?** Gosto de problemas difíceis e de times que levam qualidade a sério.
 
